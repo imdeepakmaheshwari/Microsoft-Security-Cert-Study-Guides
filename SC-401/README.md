@@ -4,7 +4,7 @@
 **Outline checked:** 1 December 2026, against the skills measured **as of October 28, 2026**
 **Passing score:** 700 / 1000
 
-[← All guides](../README.md)
+[← All guides](../)
 
 ---
 

@@ -4,8 +4,8 @@ Free, exam-focused study notes for Microsoft security certifications, built only
 
 | Exam | Certification | Study guide |
 |---|---|---|
-| **SC-401** | Microsoft Certified: Information Security Administrator Associate | [SC-401 study guide →](SC-401/README.md) |
-| **SC-900** | Microsoft Certified: Security, Compliance, and Identity Fundamentals | [SC-900 study guide →](SC-900/README.md) |
+| **SC-401** | Microsoft Certified: Information Security Administrator Associate | [SC-401 study guide →](SC-401/) |
+| **SC-900** | Microsoft Certified: Security, Compliance, and Identity Fundamentals | [SC-900 study guide →](SC-900/) |
 
 ## What's in each guide
 

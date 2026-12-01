@@ -1,0 +1,25 @@
+title: Microsoft Security Certification Study Guides
+description: Free SC-401 and SC-900 study guides for 2026 - official exam domains, common exam traps and original practice questions with Microsoft Learn links.
+url: https://imdeepakmaheshwari.github.io
+baseurl: /Microsoft-Security-Cert-Study-Guides
+lang: en
+author: Deepak Maheshwari
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+  - jekyll-readme-index
+relative_links:
+  enabled: true
+  collections: false
+exclude: [LICENSE]
+defaults:
+  - scope: {path: "SC-401"}
+    values:
+      title: "SC-401 Study Guide 2026 - Microsoft Information Security Administrator"
+      description: "Free SC-401 study guide (2026): official skills measured with weightings, DLP, retention and sensitivity label exam traps, and 5 original practice questions with Microsoft Learn links."
+  - scope: {path: "SC-900"}
+    values:
+      title: "SC-900 Study Guide 2026 - Security, Compliance, and Identity Fundamentals"
+      description: "Free SC-900 study guide (2026): official skills measured with weightings, Entra, Defender, Sentinel and Purview exam traps, and 5 original practice questions with Microsoft Learn links."
