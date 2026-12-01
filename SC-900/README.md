@@ -1,7 +1,7 @@
 # SC-900 Study Guide 2026: Microsoft Security, Compliance, and Identity Fundamentals
 
-**Certification:** Microsoft Certified: Security, Compliance, and Identity Fundamentals
-**Outline checked:** 1 December 2026, against the skills measured **as of October 21, 2026**
+**Certification:** Microsoft Certified: Security, Compliance, and Identity Fundamentals  
+**Outline checked:** 1 December 2026, against the skills measured **as of October 21, 2026**  
 **Passing score:** 700 / 1000
 
 [← All guides](../)

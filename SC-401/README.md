@@ -1,7 +1,7 @@
 # SC-401 Study Guide 2026: Administering Information Security in Microsoft 365
 
-**Certification:** Microsoft Certified: Information Security Administrator Associate
-**Outline checked:** 1 December 2026, against the skills measured **as of October 28, 2026**
+**Certification:** Microsoft Certified: Information Security Administrator Associate  
+**Outline checked:** 1 December 2026, against the skills measured **as of October 28, 2026**  
 **Passing score:** 700 / 1000
 
 [← All guides](../)
